@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>다원콘텐츠랩 | 전주 기관 사진·영상 콘텐츠 제작</title>
-<meta name="description" content="다원콘텐츠랩은 전주에 있는 기관 전문 사진·영상 콘텐츠 제작사입니다. 공공기관·지자체·교육기관의 홍보영상, 행사 기록, 결과보고용 사진을 기획부터 납품까지 한 흐름으로 맡습니다.">
-<meta property="og:title" content="다원콘텐츠랩 | 전주 기관 사진·영상 콘텐츠 제작">
-<meta property="og:description" content="공공기관·지자체·교육기관의 홍보영상, 행사 기록, 결과보고용 사진. 기획부터 촬영, 편집, 납품까지 한 흐름으로.">
+<title>다원콘텐츠랩 | 전주 사진·영상 콘텐츠 제작</title>
+<meta name="description" content="다원콘텐츠랩은 전주를 기반으로 기업, 기관, 지역 브랜드의 사진과 영상을 만드는 콘텐츠 제작사입니다. 홍보영상, 행사·공연 기록, 인쇄물용 사진, 항공촬영까지 기획부터 납품을 한 팀에서 책임집니다.">
+<meta property="og:title" content="다원콘텐츠랩 | 전주 사진·영상 콘텐츠 제작">
+<meta property="og:description" content="브랜드의 이야기를 남다른 시선으로 담습니다. 홍보영상, 행사·공연 기록, 인쇄물용 사진, 항공촬영까지 한 팀에서.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://nampro13.github.io/dawon-site/">
 <meta property="og:image" content="https://nampro13.github.io/dawon-site/og.png">
@@ -30,17 +30,17 @@
   "founder": "남경선",
   "url": "https://nampro13.github.io/dawon-site/",
   "image": "https://nampro13.github.io/dawon-site/og.png",
-  "sameAs": ["https://pf.kakao.com/_nEMxan", "https://www.threads.com/@dawon.lab"],
+  "sameAs": ["https://pf.kakao.com/_nEMxan", "https://www.instagram.com/dawon.lab/", "https://www.threads.com/@dawon.lab"],
   "telephone": "+82-10-2567-4783",
   "address": {
     "@type": "PostalAddress",
-    "streetAddress": "아중로 33, 전주정보문화산업진흥원 D동 107호",
-    "addressLocality": "전주시 완산구",
+    "streetAddress": "오공로 123, 전북창조경제혁신센터 518호",
+    "addressLocality": "전주시 덕진구",
     "addressRegion": "전북특별자치도",
     "addressCountry": "KR"
   },
   "areaServed": "전북특별자치도",
-  "description": "공공기관·지자체·교육기관 대상 사진·영상 콘텐츠 기획 및 제작"
+  "description": "기업·기관·지역 브랜드를 위한 사진·영상 콘텐츠 기획 및 제작"
 }
 </script>
 <style>
@@ -52,6 +52,8 @@
   --ink-soft: #4A4F55;
   --line: #C9CDCA;
   --rec: #D23A24;
+  --af: #3B7A57;      /* 초점 확인(AF) 초록: 마우스를 올린 대상, 진행 단계 표시 */
+  --night: #121417;   /* 진행 방식 섹션의 어두운 바탕 */
   --display: "Hahmlet", "Nanum Myeongjo", "AppleMyungjo", serif;
   --body: "IBM Plex Sans KR", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
   --mono: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
@@ -73,6 +75,7 @@ body {
   -webkit-font-smoothing: antialiased;
 }
 a { color: inherit; }
+a, .btn, .services li, .channels a { transition: background-color .2s ease, color .2s ease, border-color .2s ease, transform .2s ease; }
 a:focus-visible, button:focus-visible { outline: 2px solid var(--rec); outline-offset: 3px; }
 h1, h2, h3 { font-family: var(--display); font-weight: 700; line-height: 1.3; text-wrap: balance; margin: 0; }
 p { margin: 0; }
@@ -94,7 +97,8 @@ section[id], main[id] { scroll-margin-top: 76px; }
 .logo small { font-family: var(--mono); font-weight: 400; font-size: 11px; color: var(--ink-soft); letter-spacing: .08em; }
 .top nav { display: flex; gap: 22px; font-size: 15px; }
 .top nav a { text-decoration: none; color: var(--ink-soft); }
-.top nav a:hover { color: var(--ink); }
+.top nav a { border-bottom: 1px solid transparent; }
+.top nav a:hover { color: var(--ink); border-bottom-color: var(--af); }
 .top .call { font-family: var(--mono); font-size: 14px; text-decoration: none; padding: 7px 12px; border: 1px solid var(--ink); border-radius: 2px; white-space: nowrap; }
 .top .call:hover { background: var(--ink); color: var(--paper); }
 
@@ -123,7 +127,11 @@ section[id], main[id] { scroll-margin-top: 76px; }
 .btn { display: inline-flex; align-items: center; gap: 10px; padding: 14px 22px; border-radius: 2px; text-decoration: none; font-weight: 600; font-size: 16px; border: 1px solid var(--ink); }
 .btn-primary { background: var(--ink); color: var(--paper); }
 .btn-primary:hover { background: #000; }
-.btn-ghost:hover { background: var(--paper-2); }
+.btn-ghost:hover { background: var(--paper-2); border-color: var(--af); }
+.btn-primary:hover { transform: translateY(-1px); }
+.ig-link { display: inline-flex; align-items: center; gap: 8px; align-self: center; margin-left: 6px; font-size: 15px; color: var(--ink-soft); text-decoration: none; border-bottom: 1px solid transparent; padding: 2px 0; }
+.ig-link svg { width: 18px; height: 18px; }
+.ig-link:hover { color: var(--ink); border-bottom-color: var(--af); }
 .btn .mono { font-weight: 400; font-size: 14px; }
 
 /* 한 줄 사실 */
@@ -137,7 +145,11 @@ section[id], main[id] { scroll-margin-top: 76px; }
 /* 섹션 공통 */
 section.block { padding: clamp(64px, 9vw, 112px) 0 0; }
 .sec-head { display: grid; grid-template-columns: 200px 1fr; gap: 24px; margin-bottom: 40px; align-items: baseline; }
-.sec-head .mono { color: var(--ink-soft); }
+.scene { position: relative; display: inline-flex; gap: 10px; align-items: baseline; justify-self: start; padding: 6px 10px; font-family: var(--mono); font-size: 13px; letter-spacing: .04em; color: var(--ink-soft); }
+.scene b { font-weight: 500; color: var(--ink); }
+.scene::before, .scene::after { content: ""; position: absolute; width: 8px; height: 8px; border: 0 solid currentColor; }
+.scene::before { top: 0; left: 0; border-top-width: 1.5px; border-left-width: 1.5px; }
+.scene::after { bottom: 0; right: 0; border-bottom-width: 1.5px; border-right-width: 1.5px; }
 .sec-head h2 { font-size: clamp(26px, 3.4vw, 38px); }
 
 /* 소개 */
@@ -151,14 +163,30 @@ section.block { padding: clamp(64px, 9vw, 112px) 0 0; }
 
 /* 서비스 */
 .services { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--ink); }
-.services li { display: grid; grid-template-columns: 200px 1.1fr 1fr; gap: 24px; padding: 26px 0; border-bottom: 1px solid var(--line); }
+.services li { position: relative; display: grid; grid-template-columns: 200px 1.1fr 1fr; gap: 24px; padding: 26px 0; border-bottom: 1px solid var(--line); }
+.services li::before, .services li::after { content: ""; position: absolute; width: 14px; height: 14px; border: 0 solid var(--af); opacity: 0; transition: opacity .2s ease, transform .2s ease; pointer-events: none; }
+.services li::before { top: 8px; left: -14px; border-top-width: 2px; border-left-width: 2px; transform: translate(-6px, -6px); }
+.services li::after { bottom: 8px; right: -14px; border-bottom-width: 2px; border-right-width: 2px; transform: translate(6px, 6px); }
+.services li:hover::before, .services li:hover::after { opacity: 1; transform: none; }
+.services li:hover h3 { color: var(--af); }
+.services h3 { transition: color .2s ease; }
 .services .no { font-family: var(--mono); font-size: 13px; color: var(--ink-soft); padding-top: 6px; }
 .services h3 { font-size: 22px; }
 .services p { color: var(--ink-soft); font-size: 16px; }
 .services .tags { font-size: 14px; color: var(--ink); }
 .extra { margin-top: 20px; font-size: 15px; color: var(--ink-soft); padding-left: 224px; }
 
-/* 진행 방식 */
+/* 진행 방식: 어두운 띠 */
+.band-dark { background: var(--night); color: var(--paper); margin-top: clamp(64px, 9vw, 112px); padding: clamp(64px, 9vw, 104px) 0 !important; }
+.band-dark .scene { color: #9AA0A6; }
+.band-dark .scene b { color: var(--paper); }
+.band-dark .steps li { border-top-color: #4A5057; }
+.band-dark .steps li:first-child { border-top-color: var(--af); }
+.band-dark .steps li::before { color: #7FB596; }
+.band-dark .steps span { color: #A9AEB4; }
+.band-dark .note { background: #1C1F23; border-left-color: var(--af); color: #D6D9DC; }
+.steps li { transition: border-color .2s ease; }
+.band-dark .steps li:hover { border-top-color: var(--af); }
 .steps { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(6, 1fr); gap: 0; counter-reset: step; }
 .steps li { position: relative; padding: 18px 16px 0 0; border-top: 2px solid var(--ink); counter-increment: step; }
 .steps li::before { content: "0" counter(step); font-family: var(--mono); font-size: 13px; color: var(--ink-soft); display: block; margin-bottom: 8px; }
@@ -174,7 +202,13 @@ section.block { padding: clamp(64px, 9vw, 112px) 0 0; }
 .log td:first-child { font-family: var(--mono); font-size: 14px; white-space: nowrap; color: var(--ink-soft); font-variant-numeric: tabular-nums; width: 120px; }
 .log td:nth-child(3) { color: var(--ink-soft); font-size: 15px; }
 .log .kind { font-size: 13px; border: 1px solid var(--line); padding: 2px 8px; border-radius: 2px; white-space: nowrap; }
-.log-wrap { overflow-x: auto; }
+.log-wrap { overflow-x: auto; position: relative; padding: 18px 20px 6px; }
+.log-wrap::before, .log-wrap::after { content: ""; position: absolute; width: 22px; height: 22px; border: 0 solid var(--ink); }
+.log-wrap::before { top: 0; left: 0; border-top-width: 2px; border-left-width: 2px; }
+.log-wrap::after { bottom: 0; right: 0; border-bottom-width: 2px; border-right-width: 2px; }
+.log tbody tr { transition: background-color .2s ease; }
+.log tbody tr:hover { background: var(--paper-2); }
+.log tbody tr:hover .kind { border-color: var(--af); color: var(--af); }
 
 /* 문의 */
 .contact { margin-top: clamp(64px, 9vw, 112px); background: var(--ink); color: var(--paper); padding: clamp(56px, 8vw, 96px) 0; }
@@ -184,7 +218,7 @@ section.block { padding: clamp(64px, 9vw, 112px) 0 0; }
 .tel { display: inline-block; margin-top: 30px; font-family: var(--mono); font-size: clamp(28px, 4vw, 40px); text-decoration: none; letter-spacing: .01em; border-bottom: 2px solid var(--rec); padding-bottom: 4px; }
 .channels { margin-top: 26px; display: flex; flex-wrap: wrap; gap: 12px; }
 .channels a { color: var(--paper); border: 1px solid #5A5F65; padding: 10px 16px; border-radius: 2px; text-decoration: none; font-size: 15px; }
-.channels a:hover { border-color: var(--paper); }
+.channels a:hover { border-color: var(--af); background: #1E2226; }
 .checklist h3 { font-family: var(--body); font-size: 15px; font-weight: 600; color: #B9BDC1; margin-bottom: 14px; }
 .checklist ol { margin: 0; padding: 0; list-style: none; display: grid; gap: 0; border-top: 1px solid #3A3E43; }
 .checklist li { display: grid; grid-template-columns: 34px 1fr; padding: 13px 0; border-bottom: 1px solid #3A3E43; font-size: 16px; }
@@ -206,6 +240,7 @@ footer p { line-height: 1.8; }
   .sec-head, .about { grid-template-columns: 1fr; gap: 10px; }
   .services li { grid-template-columns: 1fr; gap: 8px; }
   .extra { padding-left: 0; }
+  .services li::before, .services li::after { display: none; }
   .steps { grid-template-columns: repeat(2, 1fr); row-gap: 26px; }
   .contact .wrap { grid-template-columns: 1fr; }
 }
@@ -214,10 +249,14 @@ footer p { line-height: 1.8; }
   .top .call { display: none; }
   .finder-meta .hide-sm { display: none; }
   .finder { padding-top: 52px; padding-bottom: 60px; }
+  .actions { display: grid; grid-template-columns: 1fr; gap: 10px; }
+  .actions .btn { justify-content: center; padding: 14px 12px; }
+  .ig-link { justify-self: center; margin: 4px 0 0; }
   .facts ul { grid-template-columns: 1fr; }
   .facts li { border-left: 0 !important; padding-left: 0 !important; border-top: 1px solid var(--line); }
   .facts li:first-child { border-top: 0; }
   .steps { grid-template-columns: 1fr; }
+  .log-wrap { padding: 12px 14px 4px; }
   .log thead { display: none; }
   .log, .log tbody, .log tr, .log td { display: block; width: 100%; }
   .log tr { padding: 16px 0; border-bottom: 1px solid var(--line); display: grid; grid-template-columns: 1fr auto; gap: 4px 12px; }
@@ -239,6 +278,7 @@ footer p { line-height: 1.8; }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   .corner, .rec i { animation: none; }
+  *, *::before, *::after { transition: none !important; }
 }
 </style>
 </head>
@@ -276,11 +316,12 @@ footer p { line-height: 1.8; }
           <span class="hide-sm">PLAN → SHOOT → EDIT → DELIVER</span>
         </div>
 
-        <h1>기관의 이야기를<br><em>정확한 시선</em>으로 기록합니다.</h1>
-        <p class="lead">다원콘텐츠랩은 공공기관·지자체·교육기관의 홍보영상, 행사 기록, 결과보고용 사진을 만듭니다. 기획부터 촬영, 편집, 납품까지 대표가 직접 한 흐름으로 맡습니다.</p>
+        <h1>브랜드의 이야기를<br><em>남다른 시선</em>으로 담습니다.</h1>
+        <p class="lead">다원콘텐츠랩은 전주를 기반으로 기업, 기관, 지역 브랜드의 사진과 영상을 만듭니다. 기획부터 촬영, 편집, 납품까지 한 팀에서 맡아 끝까지 책임지는 제작 파트너입니다.</p>
         <div class="actions">
           <a class="btn btn-primary" href="tel:01025674783">전화 문의 <span class="mono">010-2567-4783</span></a>
-          <a class="btn btn-ghost" href="https://pf.kakao.com/_nEMxan" target="_blank" rel="noopener">카카오톡 채널 문의</a>
+          <a class="btn btn-ghost" href="https://pf.kakao.com/_nEMxan" target="_blank" rel="noopener">카카오톡 상담</a>
+          <a class="ig-link" href="https://www.instagram.com/dawon.lab/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor" stroke="none"/></svg>@dawon.lab 작업 보기</a>
         </div>
       </div>
     </div>
@@ -289,9 +330,9 @@ footer p { line-height: 1.8; }
   <div class="facts">
     <div class="wrap">
       <ul>
-        <li><b>전주 기반</b><span>전주정보문화산업진흥원 입주기업</span></li>
-        <li><b>기관 전문</b><span>공공기관·지자체·교육기관 중심</span></li>
-        <li><b>한 흐름 제작</b><span>기획·촬영·편집·납품 직접 총괄</span></li>
+        <li><b>로컬 중심</b><span>전북창조경제혁신센터 입주기업</span></li>
+        <li><b>전문 제작</b><span>깔끔한 일처리, 완성도 높은 결과물</span></li>
+        <li><b>신뢰</b><span>전주정보문화산업진흥원 표창 수상</span></li>
         <li><b>빠른 납품</b><span>행사·공연 영상 당일 편집 대응</span></li>
       </ul>
     </div>
@@ -299,15 +340,16 @@ footer p { line-height: 1.8; }
 
   <section class="block" id="about">
     <div class="wrap about">
-      <p class="mono" style="color:var(--ink-soft)">01 소개</p>
+      <p class="scene"><b>S#1</b>소개</p>
       <div class="about-body">
-        <p class="quote">같은 장면도 어떤 시선으로 보느냐에 따라 전혀 다르게 남습니다. 저희는 기관이 전하고 싶은 것을 먼저 정리하고, 그 방향에 맞게 찍고 편집합니다.</p>
-        <p>콘텐츠 제작은 여러 단계를 거치며 외주가 겹치다 보면 처음 기획 의도가 흐려지기 쉽습니다. 다원콘텐츠랩은 대표가 기획 미팅부터 현장 촬영, 편집과 수정까지 직접 맡습니다. 담당자는 한 사람과만 소통하면 되고, 처음 정한 목적과 품질이 끝까지 유지됩니다.</p>
-        <p>현장에는 늘 변수가 있습니다. 촬영 전에 꼭 남겨야 할 장면과 우선순위를 담당자와 함께 정해두기 때문에, 일정이 바뀌거나 상황이 달라져도 필요한 결과물은 반드시 챙깁니다.</p>
+        <p class="quote">같은 장면도 어떤 시선으로 보느냐에 따라 전혀 다르게 남습니다. 다원콘텐츠랩은 그 차이를 만드는 일을 합니다.</p>
+        <p>전주와 전북의 사람, 거리, 행사를 오래 기록하며 이 지역을 누구보다 아끼게 되었습니다. 익숙한 풍경에서도 그곳만의 결을 찾아내고, 브랜드가 가진 이야기를 가장 좋은 얼굴로 보여주는 일. 저희는 그 일에 자부심을 갖고 있습니다.</p>
+        <p>결과물만큼 과정도 깔끔해야 한다고 믿습니다. 기획부터 납품까지 한 팀에서 책임지기 때문에 여러 업체를 오가며 조율할 필요가 없고, 약속한 일정과 품질은 끝까지 지켜집니다. 한 번 함께 일한 분들이 다시 찾는 파트너가 되는 것, 그것이 다원콘텐츠랩이 일하는 기준입니다.</p>
         <dl class="profile">
           <dt>대표</dt><dd>남경선 · 사진작가, 영상 제작자, 촬영 교육 강사</dd>
           <dt>이력</dt><dd>‘간직하고픈 지금’ 창업 → 와이에스콘텐츠 → 다원콘텐츠랩</dd>
-          <dt>소재지</dt><dd>전주정보문화산업진흥원 D동 107호</dd>
+          <dt>소재지</dt><dd>전북창조경제혁신센터 518호</dd>
+          <dt>수상</dt><dd>전주정보문화산업진흥원 표창</dd>
         </dl>
       </div>
     </div>
@@ -316,40 +358,40 @@ footer p { line-height: 1.8; }
   <section class="block" id="services">
     <div class="wrap">
       <div class="sec-head">
-        <p class="mono">02 제작 분야</p>
-        <h2>기관에 필요한 콘텐츠를 만듭니다</h2>
+        <p class="scene"><b>S#2</b>제작 분야</p>
+        <h2>브랜드에 필요한 콘텐츠를 만듭니다</h2>
       </div>
       <ul class="services">
         <li>
           <span class="no">A · 홍보</span>
-          <h3>기관 홍보영상·사진</h3>
+          <h3>브랜드 홍보영상·사진</h3>
           <div>
-            <p>기관 소개, 사업 성과, 지원사업 결과물을 영상과 사진으로 정리합니다.</p>
-            <p class="tags">기관 소개 영상 · 사업 홍보 영상 · 숏폼 · 보도용 사진</p>
+            <p>기업과 기관, 지역 브랜드의 소개와 성과를 영상과 사진으로 보여줍니다.</p>
+            <p class="tags">브랜드 필름 · 기업·기관 소개 영상 · 제품·공간 사진 · 숏폼</p>
           </div>
         </li>
         <li>
           <span class="no">B · 기록</span>
           <h3>행사·공연 기록</h3>
           <div>
-            <p>포럼, 박람회, 축제, 공연을 현장에서 기록하고 필요하면 당일 편집본까지 전달합니다.</p>
+            <p>포럼, 박람회, 축제, 공연, 기업 행사를 현장에서 기록하고, 필요하면 당일 편집본까지 전달합니다.</p>
             <p class="tags">행사 스케치 영상 · 공연 아카이빙 · 현장 사진</p>
           </div>
         </li>
         <li>
-          <span class="no">C · 보고</span>
-          <h3>결과보고·인쇄물용 사진</h3>
+          <span class="no">C · 인쇄</span>
+          <h3>인쇄물·결과보고용 사진</h3>
           <div>
-            <p>사업 결과보고 앨범과 홍보책자에 들어갈 사진을 촬영하고, 앨범 구성까지 함께 맡습니다.</p>
-            <p class="tags">종합 사진앨범 · 홍보책자 사진 · 결과보고 자료</p>
+            <p>홍보책자, 브로슈어, 사업 결과보고 앨범에 들어갈 사진을 촬영하고 구성까지 함께 맡습니다.</p>
+            <p class="tags">홍보책자·브로슈어 사진 · 종합 사진앨범 · 결과보고 자료</p>
           </div>
         </li>
         <li>
           <span class="no">D · 교육</span>
           <h3>교육 콘텐츠·촬영 강의</h3>
           <div>
-            <p>대학·기관의 강의 영상을 제작하고, 직원과 주민 대상 스마트폰 촬영 교육을 진행합니다.</p>
-            <p class="tags">인터넷 강의 콘텐츠 · 촬영 원데이 클래스 · 기관 출강</p>
+            <p>강의 영상을 제작하고, 기업·기관·지역 주민을 대상으로 스마트폰 촬영 교육을 진행합니다.</p>
+            <p class="tags">인터넷 강의 콘텐츠 · 촬영 원데이 클래스 · 출강</p>
           </div>
         </li>
         <li>
@@ -361,32 +403,32 @@ footer p { line-height: 1.8; }
           </div>
         </li>
       </ul>
-      <p class="extra">AI 도구는 편집과 보정 시간을 줄이는 데만 씁니다. 기관 행사 사진과 인물 사진을 AI로 생성하거나 사실과 다르게 바꾸지 않습니다.</p>
+      <p class="extra">AI 도구는 편집과 보정 시간을 줄이는 데만 씁니다. 현장 사진과 인물 사진을 AI로 생성하거나 사실과 다르게 바꾸지 않습니다.</p>
     </div>
   </section>
 
-  <section class="block" id="process">
+  <section class="block band-dark" id="process">
     <div class="wrap">
       <div class="sec-head">
-        <p class="mono">03 진행 방식</p>
-        <h2>우선순위부터 정하고 시작합니다</h2>
+        <p class="scene"><b>S#3</b>진행 방식</p>
+        <h2>체계적인 업무 시스템으로 움직입니다</h2>
       </div>
       <ol class="steps">
-        <li><b>우선순위 미팅</b><span>목적, 용도, 꼭 남길 장면을 정리합니다</span></li>
+        <li><b>상담·목표 정리</b><span>목적, 용도, 꼭 담을 장면을 정리합니다</span></li>
         <li><b>기획안·견적</b><span>촬영 계획과 견적서를 드립니다</span></li>
-        <li><b>현장 촬영</b><span>대표가 직접 현장을 맡습니다</span></li>
-        <li><b>편집·보정</b><span>정한 우선순위에 맞춰 편집합니다</span></li>
+        <li><b>현장 촬영</b><span>계획에 맞춰 현장을 진행합니다</span></li>
+        <li><b>편집·보정</b><span>기획 의도에 맞춰 편집합니다</span></li>
         <li><b>검토·수정</b><span>담당자 의견을 반영해 다듬습니다</span></li>
         <li><b>납품·정산</b><span>최종본 전달, 세금계산서 발행</span></li>
       </ol>
-      <p class="note">견적은 부가세 별도(공급가) 기준으로 안내합니다. 기관 계약과 예산 집행에 필요한 견적서, 사업자등록증 사본, 세금계산서를 바로 준비해 드립니다.</p>
+      <p class="note">단계마다 진행 상황을 공유하고, 견적은 부가세 별도(공급가) 기준으로 안내합니다. 계약과 예산 집행에 필요한 견적서, 사업자등록증 사본, 세금계산서를 바로 준비해 드립니다.</p>
     </div>
   </section>
 
   <section class="block" id="works">
     <div class="wrap">
       <div class="sec-head">
-        <p class="mono">04 주요 실적</p>
+        <p class="scene"><b>S#4</b>주요 실적</p>
         <h2>최근 작업과 활동</h2>
       </div>
       <div class="log-wrap">
@@ -414,6 +456,7 @@ footer p { line-height: 1.8; }
         <a class="tel" href="tel:01025674783">010-2567-4783</a>
         <div class="channels">
           <a href="https://pf.kakao.com/_nEMxan" target="_blank" rel="noopener">카카오톡 채널</a>
+          <a href="https://www.instagram.com/dawon.lab/" target="_blank" rel="noopener">인스타그램 @dawon.lab</a>
           <a href="mailto:nampro8037@naver.com">nampro8037@naver.com</a>
           <a href="https://www.threads.com/@dawon.lab" target="_blank" rel="noopener">Threads @dawon.lab</a>
         </div>
@@ -421,7 +464,7 @@ footer p { line-height: 1.8; }
       <div class="checklist">
         <h3>문의하실 때 알려주시면 견적이 빨라집니다</h3>
         <ol>
-          <li><span>01</span><div>기관명과 담당자 연락처</div></li>
+          <li><span>01</span><div>회사·기관명과 담당자 연락처</div></li>
           <li><span>02</span><div>일정과 장소<small>행사 시간, 리허설 여부 포함</small></div></li>
           <li><span>03</span><div>결과물 용도<small>홍보 게시, 결과보고, 인쇄물, 보도자료 등</small></div></li>
           <li><span>04</span><div>필요한 형식<small>사진, 영상, 숏폼, 항공촬영</small></div></li>
@@ -434,7 +477,7 @@ footer p { line-height: 1.8; }
 
 <footer>
   <div class="wrap">
-    <p>다원콘텐츠랩 · 대표 남경선 · 010-2567-4783<br>전북특별자치도 전주시 완산구 아중로 33, 전주정보문화산업진흥원 D동 107호</p>
+    <p>다원콘텐츠랩 · 대표 남경선 · 010-2567-4783<br>전북특별자치도 전주시 덕진구 오공로 123, 전북창조경제혁신센터 518호</p>
     <p>© 2026 다원콘텐츠랩</p>
   </div>
 </footer>
