@@ -3,11 +3,20 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>다원콘텐츠랩</title>
+<title>다원콘텐츠랩 | 전주 기관 사진·영상 콘텐츠 제작</title>
 <meta name="description" content="다원콘텐츠랩은 전주에 있는 기관 전문 사진·영상 콘텐츠 제작사입니다. 공공기관·지자체·교육기관의 홍보영상, 행사 기록, 결과보고용 사진을 기획부터 납품까지 한 흐름으로 맡습니다.">
 <meta property="og:title" content="다원콘텐츠랩 | 전주 기관 사진·영상 콘텐츠 제작">
 <meta property="og:description" content="공공기관·지자체·교육기관의 홍보영상, 행사 기록, 결과보고용 사진. 기획부터 촬영, 편집, 납품까지 한 흐름으로.">
 <meta property="og:type" content="website">
+<meta property="og:url" content="https://nampro13.github.io/dawon-site/">
+<meta property="og:image" content="https://nampro13.github.io/dawon-site/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:site_name" content="다원콘텐츠랩">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://nampro13.github.io/dawon-site/">
+<meta name="theme-color" content="#16181B">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%2316181B'/%3E%3Cpath d='M14 24V14h10M40 14h10v10M50 40v10H40M24 50H14V40' fill='none' stroke='%23F2F3F1' stroke-width='4'/%3E%3Ccircle cx='32' cy='32' r='6' fill='%23D23A24'/%3E%3C/svg%3E">
 <meta property="og:locale" content="ko_KR">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -19,6 +28,9 @@
   "name": "다원콘텐츠랩",
   "alternateName": "Dawon Contents Lab",
   "founder": "남경선",
+  "url": "https://nampro13.github.io/dawon-site/",
+  "image": "https://nampro13.github.io/dawon-site/og.png",
+  "sameAs": ["https://pf.kakao.com/_nEMxan", "https://www.threads.com/@dawon.lab"],
   "telephone": "+82-10-2567-4783",
   "address": {
     "@type": "PostalAddress",
@@ -66,6 +78,9 @@ h1, h2, h3 { font-family: var(--display); font-weight: 700; line-height: 1.3; te
 p { margin: 0; }
 .wrap { max-width: var(--wrap); margin: 0 auto; padding: 0 var(--gutter); }
 .mono { font-family: var(--mono); font-size: 13px; letter-spacing: .04em; }
+.skip { position: absolute; left: 12px; top: -60px; z-index: 30; background: var(--ink); color: var(--paper); padding: 10px 14px; border-radius: 2px; }
+.skip:focus { top: 12px; }
+section[id], main[id] { scroll-margin-top: 76px; }
 
 /* 상단 바 */
 .top {
@@ -198,11 +213,21 @@ footer p { line-height: 1.8; }
   body { font-size: 16px; }
   .top .call { display: none; }
   .finder-meta .hide-sm { display: none; }
+  .finder { padding-top: 52px; padding-bottom: 60px; }
   .facts ul { grid-template-columns: 1fr; }
   .facts li { border-left: 0 !important; padding-left: 0 !important; border-top: 1px solid var(--line); }
   .facts li:first-child { border-top: 0; }
   .steps { grid-template-columns: 1fr; }
-  .log td:first-child { width: auto; }
+  .log thead { display: none; }
+  .log, .log tbody, .log tr, .log td { display: block; width: 100%; }
+  .log tr { padding: 16px 0; border-bottom: 1px solid var(--line); display: grid; grid-template-columns: 1fr auto; gap: 4px 12px; }
+  .log td { border: 0; padding: 0; }
+  .log td:first-child { width: auto; grid-column: 1; }
+  .log td:nth-child(2) { grid-column: 1 / -1; grid-row: 2; font-weight: 500; }
+  .log td:nth-child(3) { grid-column: 1 / -1; grid-row: 3; }
+  .log td:nth-child(4) { grid-column: 2; grid-row: 1; }
+  .mobile-call { transition: transform .25s ease, opacity .25s ease; }
+  .mobile-call.away { transform: translateY(120%); opacity: 0; pointer-events: none; }
   .mobile-call {
     display: flex; position: fixed; left: 12px; right: 12px; bottom: 12px; z-index: 20;
     justify-content: center; align-items: center; gap: 10px;
@@ -218,6 +243,7 @@ footer p { line-height: 1.8; }
 </style>
 </head>
 <body>
+<a class="skip" href="#contact">문의로 바로 가기</a>
 
 <header class="top">
   <div class="wrap">
@@ -335,7 +361,7 @@ footer p { line-height: 1.8; }
           </div>
         </li>
       </ul>
-      <p class="extra">편집·보정 과정에는 AI 도구를 적극 활용해 작업 시간을 줄이고, 그만큼 기획과 현장에 더 집중합니다.</p>
+      <p class="extra">AI 도구는 편집과 보정 시간을 줄이는 데만 씁니다. 기관 행사 사진과 인물 사진을 AI로 생성하거나 사실과 다르게 바꾸지 않습니다.</p>
     </div>
   </section>
 
@@ -353,7 +379,7 @@ footer p { line-height: 1.8; }
         <li><b>검토·수정</b><span>담당자 의견을 반영해 다듬습니다</span></li>
         <li><b>납품·정산</b><span>최종본 전달, 세금계산서 발행</span></li>
       </ol>
-      <p class="note">견적은 부가세 별도(공급가) 기준으로 안내하며, 기관 예산 집행에 필요한 견적서와 세금계산서를 발행합니다.</p>
+      <p class="note">견적은 부가세 별도(공급가) 기준으로 안내합니다. 기관 계약과 예산 집행에 필요한 견적서, 사업자등록증 사본, 세금계산서를 바로 준비해 드립니다.</p>
     </div>
   </section>
 
@@ -415,5 +441,15 @@ footer p { line-height: 1.8; }
 
 <a class="mobile-call" href="tel:01025674783"><i aria-hidden="true"></i>전화 문의 010-2567-4783</a>
 
+<script>
+(function () {
+  var btn = document.querySelector('.mobile-call');
+  var target = document.getElementById('contact');
+  if (!btn || !target || !('IntersectionObserver' in window)) return;
+  new IntersectionObserver(function (entries) {
+    btn.classList.toggle('away', entries[0].isIntersecting);
+  }, { threshold: 0.15 }).observe(target);
+})();
+</script>
 </body>
 </html>
