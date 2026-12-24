@@ -368,6 +368,34 @@ footer p { line-height: 1.8; }
     padding: 16px;
   }
 }
+
+/* 포트폴리오 */
+.pf-h { font-size: clamp(19px, 2vw, 22px); margin: 0 0 16px; padding-top: 16px; border-top: 1px solid var(--ink); }
+.pf-block + .pf-block { margin-top: clamp(40px, 5vw, 60px); }
+.pf-videos { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px 16px; }
+.pf-videos li { position: relative; }
+.pf-videos a { display: block; text-decoration: none; }
+.pf-thumb { position: relative; display: block; aspect-ratio: 16 / 9; overflow: hidden; background: var(--night); }
+.pf img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.pf-play { position: absolute; left: 12px; bottom: 12px; display: inline-flex; align-items: center; gap: 8px; padding: 5px 10px; background: var(--night); color: var(--paper); font-family: var(--mono); font-size: 13px; border-radius: 2px; }
+.pf-play::before { content: ""; border-left: 9px solid currentColor; border-top: 5.5px solid transparent; border-bottom: 5.5px solid transparent; }
+.pf-title { display: block; margin-top: 12px; font-weight: 600; font-size: 17px; line-height: 1.45; word-break: keep-all; }
+.pf-sub { display: block; margin-top: 2px; font-size: 15px; color: var(--ink-soft); }
+.pf-videos a:hover .pf-title { color: var(--af); }
+.pf-videos a:focus-visible { outline: 2px solid var(--af); outline-offset: 4px; }
+.pf-photos { display: grid; grid-template-columns: 2fr 1fr; grid-template-rows: 1fr 1fr; gap: 10px; aspect-ratio: 9 / 4; }
+.pf-photos figure { position: relative; margin: 0; min-width: 0; min-height: 0; overflow: hidden; background: var(--paper-2); }
+.pf-photos figure:first-child { grid-row: 1 / 3; }
+.pf-flip { grid-template-columns: 1fr 2fr; }
+.pf-flip figure:first-child { grid-column: 2; }
+.pf-photos figcaption { position: absolute; left: 0; bottom: 0; padding: 5px 11px; font-size: 14px; background: var(--paper); color: var(--ink); }
+@media (max-width: 760px) {
+  .pf-videos { grid-template-columns: 1fr; }
+  .pf-photos, .pf-flip { grid-template-columns: 1fr 1fr; grid-template-rows: auto auto; aspect-ratio: auto; gap: 8px; }
+  .pf-photos figure { aspect-ratio: 3 / 2; }
+  .pf-photos figure:first-child { grid-row: 1; grid-column: 1 / 3; }
+  .pf-photos figcaption { font-size: 13px; padding: 4px 9px; }
+}
 </style>
 </head>
 <body>
@@ -380,6 +408,7 @@ footer p { line-height: 1.8; }
       <a href="#about">소개</a>
       <a href="#services">제작 분야</a>
       <a href="#process">진행 방식</a>
+      <a href="#portfolio">포트폴리오</a>
       <a href="#works">실적</a>
       <a href="#contact">문의</a>
     </nav>
@@ -535,10 +564,51 @@ footer p { line-height: 1.8; }
     </div>
   </section>
 
+  <section class="block pf" id="portfolio">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="scene"><b>S#4</b>포트폴리오</p>
+        <h2>현장에서 담은 장면들</h2>
+      </div>
+      <div class="pf-block">
+        <h3 class="pf-h">영상</h3>
+        <ul class="pf-videos">
+          <li><a href="https://youtu.be/f3OzbXufpJ0" target="_blank" rel="noopener"><span class="pf-thumb"><img src="portfolio/video-wellness-festa.jpg" alt="" loading="lazy" width="1280" height="720"><span class="pf-play">3:16</span></span><span class="pf-title">내장산 웰니스페스타</span><span class="pf-sub">축제 현장 영상</span></a></li>
+          <li><a href="https://youtu.be/HRMEzazJ22E" target="_blank" rel="noopener"><span class="pf-thumb"><img src="portfolio/video-taean-symposium.jpg" alt="" loading="lazy" width="1280" height="720"><span class="pf-play">3:27</span></span><span class="pf-title">태안 원예 심포지움</span><span class="pf-sub">행사 스케치 영상</span></a></li>
+          <li><a href="https://youtu.be/KDRVRoTqKYg" target="_blank" rel="noopener"><span class="pf-thumb"><img src="portfolio/video-event-sketch.jpg" alt="" loading="lazy" width="1280" height="720"><span class="pf-play">0:31</span></span><span class="pf-title">현장의 흐름을 담는 행사 스케치</span><span class="pf-sub">짧은 스케치 영상</span></a></li>
+        </ul>
+      </div>
+      <div class="pf-block">
+        <h3 class="pf-h">행사·공연</h3>
+        <div class="pf-photos">
+          <figure><img src="portfolio/event-ceremony.jpg" alt="야외 기념식" loading="lazy"><figcaption>야외 기념식</figcaption></figure>
+          <figure><img src="portfolio/event-lecture.jpg" alt="강연장 전경" loading="lazy"><figcaption>강연장 전경</figcaption></figure>
+          <figure><img src="portfolio/concert-orchestra.jpg" alt="오케스트라 공연 무대" loading="lazy"><figcaption>오케스트라 공연 무대</figcaption></figure>
+        </div>
+      </div>
+      <div class="pf-block">
+        <h3 class="pf-h">전시·건축</h3>
+        <div class="pf-photos pf-flip">
+          <figure><img src="portfolio/exhibition-screen.jpg" alt="영상 전시관" loading="lazy"><figcaption>영상 전시관</figcaption></figure>
+          <figure><img src="portfolio/exhibition-room.jpg" alt="전시실 조명과 동선" loading="lazy"><figcaption>전시실 조명과 동선</figcaption></figure>
+          <figure><img src="portfolio/aerial-building.jpg" alt="건물 항공촬영" loading="lazy"><figcaption>건물 항공촬영</figcaption></figure>
+        </div>
+      </div>
+      <div class="pf-block">
+        <h3 class="pf-h">음식·제품</h3>
+        <div class="pf-photos">
+          <figure><img src="portfolio/food-styling.jpg" alt="음식 연출" loading="lazy"><figcaption>음식 연출</figcaption></figure>
+          <figure><img src="portfolio/product-giftset.jpg" alt="선물세트 구성" loading="lazy"><figcaption>선물세트 구성</figcaption></figure>
+          <figure><img src="portfolio/food-table.jpg" alt="상차림" loading="lazy"><figcaption>상차림</figcaption></figure>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <section class="block" id="works">
     <div class="wrap">
       <div class="sec-head">
-        <p class="scene"><b>S#4</b>주요 실적</p>
+        <p class="scene"><b>S#5</b>주요 실적</p>
         <h2>최근 작업과 활동</h2>
       </div>
       <div class="log-wrap">
