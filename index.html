@@ -280,6 +280,94 @@ footer p { line-height: 1.8; }
   .corner, .rec i { animation: none; }
   *, *::before, *::after { transition: none !important; }
 }
+.uses {
+  margin-top: clamp(40px, 6vw, 64px);
+  padding-top: clamp(28px, 4vw, 40px);
+  border-top: 1px solid var(--line);
+  color: var(--ink);
+  font-family: var(--body);
+  word-break: keep-all;
+  overflow-wrap: break-word;
+}
+.uses .uses-title {
+  margin: 0;
+  font-family: var(--display);
+  font-size: clamp(1.25rem, 2.4vw, 1.625rem);
+  line-height: 1.4;
+  color: var(--ink);
+}
+.uses .uses-lead {
+  max-width: 40em;
+  margin: 10px 0 0;
+  font-size: 0.9375rem;
+  line-height: 1.7;
+  color: var(--ink-soft);
+}
+.uses .uses-list {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  margin: 24px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.uses .uses-item {
+  margin: 0;
+  padding: 20px;
+  border: 1px solid var(--line);
+  background: var(--paper);
+}
+.uses .uses-label {
+  margin: 0;
+  font-size: 0.8125rem;
+  line-height: 1.5;
+  color: var(--ink-soft);
+}
+.uses .uses-name {
+  margin: 6px 0 0;
+  font-family: var(--display);
+  font-size: 1.0625rem;
+  line-height: 1.45;
+  color: var(--ink);
+}
+.uses .uses-desc {
+  margin: 8px 0 0;
+  font-size: 0.875rem;
+  line-height: 1.7;
+  color: var(--ink-soft);
+}
+.uses .uses-more {
+  margin: 20px 0 0;
+  font-size: 0.9375rem;
+  line-height: 1.7;
+  color: var(--ink-soft);
+}
+.uses .uses-link {
+  display: inline-block;
+  padding: 6px 0;
+  color: var(--ink);
+  font-weight: 600;
+  text-decoration: underline;
+  text-decoration-color: var(--af);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 5px;
+}
+.uses .uses-link:hover {
+  text-decoration-color: currentColor;
+}
+.uses .uses-link:focus-visible {
+  outline: 2px solid var(--af);
+  outline-offset: 3px;
+}
+@media (max-width: 760px) {
+  .uses .uses-list {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+  .uses .uses-item {
+    padding: 16px;
+  }
+}
 </style>
 </head>
 <body>
@@ -404,6 +492,28 @@ footer p { line-height: 1.8; }
         </li>
       </ul>
       <p class="extra">AI 도구는 편집과 보정 시간을 줄이는 데만 씁니다. 현장 사진과 인물 사진을 AI로 생성하거나 사실과 다르게 바꾸지 않습니다.</p>
+      <div class="uses">
+        <h3 class="uses-title">촬영한 콘텐츠, 어디에 쓰실 계획인가요?</h3>
+        <p class="uses-lead">사용처에 따라 어떤 장면을 어떤 비율로 촬영할지 함께 정합니다.</p>
+        <ul class="uses-list">
+          <li class="uses-item">
+            <p class="uses-label">예시 1 · 행사</p>
+            <h4 class="uses-name">행사 결과보고서</h4>
+            <p class="uses-desc">행사장 전경, 발표 장면, 현장 반응을 나누어 담아 보고서 흐름에 맞게 골라 쓸 수 있습니다.</p>
+          </li>
+          <li class="uses-item">
+            <p class="uses-label">예시 2 · 공간</p>
+            <h4 class="uses-name">공간 소개 페이지</h4>
+            <p class="uses-desc">건물 외관부터 입구, 전시실까지 관람 순서대로 보여주고 주요 전시물은 가까이에서 담습니다.</p>
+          </li>
+          <li class="uses-item">
+            <p class="uses-label">예시 3 · 기업</p>
+            <h4 class="uses-name">기업 소개 영상과 세로 숏폼</h4>
+            <p class="uses-desc">홈페이지용 가로 영상에는 작업 현장 전체를, SNS용 세로 영상에는 제품과 손동작을 중심으로 담습니다.</p>
+          </li>
+        </ul>
+        <p class="uses-more"><a class="uses-link" href="#contact">촬영 구성 문의하기</a></p>
+      </div>
     </div>
   </section>
 
