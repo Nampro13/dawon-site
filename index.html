@@ -389,12 +389,24 @@ footer p { line-height: 1.8; }
 .pf-flip { grid-template-columns: 1fr 2fr; }
 .pf-flip figure:first-child { grid-column: 2; }
 .pf-photos figcaption { position: absolute; left: 0; bottom: 0; padding: 5px 11px; font-size: 14px; background: var(--paper); color: var(--ink); }
+.pf-scenes { margin-top: 28px; }
+.pf-more .pf-photos { margin-top: 10px; }
+.pf-more summary { display: inline-flex; align-items: center; gap: 8px; margin-top: 12px; padding: 8px 0; font-family: var(--mono); font-size: 14px; color: var(--ink-soft); cursor: pointer; list-style: none; }
+.pf-more summary::-webkit-details-marker { display: none; }
+.pf-more summary::before { content: "+"; display: inline-block; width: 1em; text-align: center; }
+.pf-more[open] summary::before { content: "\2212"; }
+.pf-more summary:hover { color: var(--af); }
+.pf-more summary:focus-visible { outline: 2px solid var(--af); outline-offset: 4px; }
 @media (max-width: 760px) {
   .pf-videos { grid-template-columns: 1fr; }
   .pf-photos, .pf-flip { grid-template-columns: 1fr 1fr; grid-template-rows: auto auto; aspect-ratio: auto; gap: 8px; }
   .pf-photos figure { aspect-ratio: 3 / 2; }
   .pf-photos figure:first-child { grid-row: 1; grid-column: 1 / 3; }
   .pf-photos figcaption { font-size: 13px; padding: 4px 9px; }
+  .pf-more .pf-photos { margin-top: 8px; }
+  .pf-scenes { grid-template-columns: 1fr 1fr; gap: 20px 8px; }
+  .pf-scenes .pf-title { margin-top: 8px; font-size: 15px; }
+  .pf-scenes .pf-sub { font-size: 13px; }
 }
 /* 첫 화면: 대표 사진 한 장 */
 .hero2 { padding-top: clamp(28px, 3.6vw, 52px); }
@@ -609,29 +621,137 @@ footer p { line-height: 1.8; }
           <li><a href="https://youtu.be/HRMEzazJ22E" target="_blank" rel="noopener"><span class="pf-thumb"><img src="portfolio/video-taean-symposium.jpg" alt="" loading="lazy" width="1280" height="720"><span class="pf-play">3:27</span></span><span class="pf-title">태안 원예 심포지움</span><span class="pf-sub">행사 스케치 영상</span></a></li>
           <li><a href="https://youtu.be/KDRVRoTqKYg" target="_blank" rel="noopener"><span class="pf-thumb"><img src="portfolio/video-event-sketch.jpg" alt="" loading="lazy" width="1280" height="720"><span class="pf-play">0:31</span></span><span class="pf-title">현장의 흐름을 담는 행사 스케치</span><span class="pf-sub">짧은 스케치 영상</span></a></li>
         </ul>
+        <ul class="pf-videos pf-scenes">
+          <li><span class="pf-thumb"><img src="portfolio/video-scenes-stage.jpg" alt="공연 영상 주요 장면" loading="lazy" width="1280" height="720"></span><span class="pf-title">공연 영상</span><span class="pf-sub">주요 장면</span></li>
+          <li><span class="pf-thumb"><img src="portfolio/video-scenes-festival.jpg" alt="축제 영상 주요 장면" loading="lazy" width="1280" height="720"></span><span class="pf-title">축제 영상</span><span class="pf-sub">주요 장면</span></li>
+          <li><span class="pf-thumb"><img src="portfolio/video-scenes-event.jpg" alt="행사 영상 주요 장면" loading="lazy" width="1280" height="720"></span><span class="pf-title">행사 영상</span><span class="pf-sub">주요 장면</span></li>
+          <li><span class="pf-thumb"><img src="portfolio/video-scenes-promo.jpg" alt="홍보 영상 주요 장면" loading="lazy" width="1280" height="720"></span><span class="pf-title">홍보 영상</span><span class="pf-sub">주요 장면</span></li>
+          <li><span class="pf-thumb"><img src="portfolio/video-scenes-product.jpg" alt="제품 영상 주요 장면" loading="lazy" width="1280" height="720"></span><span class="pf-title">제품 영상</span><span class="pf-sub">주요 장면</span></li>
+        </ul>
       </div>
       <div class="pf-block">
-        <h3 class="pf-h">행사·공연</h3>
+        <h3 class="pf-h">행사</h3>
         <div class="pf-photos">
-          <figure><img src="portfolio/event-ceremony.jpg" alt="야외 기념식" loading="lazy"><figcaption>야외 기념식</figcaption></figure>
-          <figure><img src="portfolio/event-lecture.jpg" alt="강연장 전경" loading="lazy"><figcaption>강연장 전경</figcaption></figure>
-          <figure><img src="portfolio/concert-orchestra.jpg" alt="오케스트라 공연 무대" loading="lazy"><figcaption>오케스트라 공연 무대</figcaption></figure>
+          <figure><img src="portfolio/event-06.jpg" alt="행사 촬영" loading="lazy" width="1500" height="1000"><figcaption>행사 촬영</figcaption></figure>
+          <figure><img src="portfolio/event-08.jpg" alt="행사 촬영" loading="lazy" width="900" height="600"><figcaption>행사 촬영</figcaption></figure>
+          <figure><img src="portfolio/event-10.jpg" alt="행사 촬영" loading="lazy" width="900" height="600"><figcaption>행사 촬영</figcaption></figure>
         </div>
+        <details class="pf-more">
+          <summary>행사 더 보기</summary>
+        <div class="pf-photos pf-flip">
+          <figure><img src="portfolio/event-ceremony.jpg" alt="행사 촬영" loading="lazy" width="1500" height="1000"><figcaption>행사 촬영</figcaption></figure>
+          <figure><img src="portfolio/event-07.jpg" alt="행사 촬영" loading="lazy" width="900" height="600"><figcaption>행사 촬영</figcaption></figure>
+          <figure><img src="portfolio/event-lecture.jpg" alt="행사 촬영" loading="lazy" width="900" height="600"><figcaption>행사 촬영</figcaption></figure>
+        </div>
+        </details>
       </div>
       <div class="pf-block">
-        <h3 class="pf-h">전시·건축</h3>
+        <h3 class="pf-h">축제</h3>
         <div class="pf-photos pf-flip">
-          <figure><img src="portfolio/exhibition-screen.jpg" alt="영상 전시관" loading="lazy"><figcaption>영상 전시관</figcaption></figure>
-          <figure><img src="portfolio/exhibition-room.jpg" alt="전시실 조명과 동선" loading="lazy"><figcaption>전시실 조명과 동선</figcaption></figure>
-          <figure><img src="portfolio/aerial-building.jpg" alt="건물 항공촬영" loading="lazy"><figcaption>건물 항공촬영</figcaption></figure>
+          <figure><img src="portfolio/festival-15.jpg" alt="축제 촬영" loading="lazy" width="1500" height="1000"><figcaption>축제 촬영</figcaption></figure>
+          <figure><img src="portfolio/festival-19.jpg" alt="축제 촬영" loading="lazy" width="900" height="600"><figcaption>축제 촬영</figcaption></figure>
+          <figure><img src="portfolio/festival-17.jpg" alt="축제 촬영" loading="lazy" width="900" height="600"><figcaption>축제 촬영</figcaption></figure>
         </div>
+        <details class="pf-more">
+          <summary>축제 더 보기</summary>
+        <div class="pf-photos">
+          <figure><img src="portfolio/festival-02.jpg" alt="축제 촬영" loading="lazy" width="1500" height="1000"><figcaption>축제 촬영</figcaption></figure>
+          <figure><img src="portfolio/festival-01.jpg" alt="축제 촬영" loading="lazy" width="900" height="600"><figcaption>축제 촬영</figcaption></figure>
+          <figure><img src="portfolio/festival-23.jpg" alt="축제 촬영" loading="lazy" width="900" height="600"><figcaption>축제 촬영</figcaption></figure>
+        </div>
+        </details>
+      </div>
+      <div class="pf-block">
+        <h3 class="pf-h">공연</h3>
+        <div class="pf-photos">
+          <figure><img src="portfolio/stage-12.jpg" alt="공연 촬영" loading="lazy" width="1500" height="1000"><figcaption>공연 촬영</figcaption></figure>
+          <figure><img src="portfolio/stage-14.jpg" alt="공연 촬영" loading="lazy" width="900" height="600"><figcaption>공연 촬영</figcaption></figure>
+          <figure><img src="portfolio/stage-20.jpg" alt="공연 촬영" loading="lazy" width="900" height="600"><figcaption>공연 촬영</figcaption></figure>
+        </div>
+        <details class="pf-more">
+          <summary>공연 더 보기</summary>
+        <div class="pf-photos pf-flip">
+          <figure><img src="portfolio/stage-16.jpg" alt="공연 촬영" loading="lazy" width="1500" height="1000"><figcaption>공연 촬영</figcaption></figure>
+          <figure><img src="portfolio/concert-orchestra.jpg" alt="공연 촬영" loading="lazy" width="900" height="600"><figcaption>공연 촬영</figcaption></figure>
+          <figure><img src="portfolio/stage-22.jpg" alt="공연 촬영" loading="lazy" width="900" height="600"><figcaption>공연 촬영</figcaption></figure>
+        </div>
+        </details>
+      </div>
+      <div class="pf-block">
+        <h3 class="pf-h">전시</h3>
+        <div class="pf-photos pf-flip">
+          <figure><img src="portfolio/exhibition-screen.jpg" alt="전시 촬영" loading="lazy" width="1500" height="999"><figcaption>전시 촬영</figcaption></figure>
+          <figure><img src="portfolio/exhibition-room.jpg" alt="전시 촬영" loading="lazy" width="900" height="599"><figcaption>전시 촬영</figcaption></figure>
+          <figure><img src="portfolio/exhibition-26.jpg" alt="전시 촬영" loading="lazy" width="900" height="599"><figcaption>전시 촬영</figcaption></figure>
+        </div>
+        <details class="pf-more">
+          <summary>전시 더 보기</summary>
+        <div class="pf-photos">
+          <figure><img src="portfolio/exhibition-28.jpg" alt="전시 촬영" loading="lazy" width="1500" height="1000"><figcaption>전시 촬영</figcaption></figure>
+          <figure><img src="portfolio/exhibition-29.jpg" alt="전시 촬영" loading="lazy" width="900" height="600"><figcaption>전시 촬영</figcaption></figure>
+          <figure><img src="portfolio/exhibition-31.jpg" alt="전시 촬영" loading="lazy" width="900" height="600"><figcaption>전시 촬영</figcaption></figure>
+        </div>
+        </details>
+      </div>
+      <div class="pf-block">
+        <h3 class="pf-h">공간·건축</h3>
+        <div class="pf-photos">
+          <figure><img src="portfolio/building-30.jpg" alt="건축 촬영" loading="lazy" width="1500" height="844"><figcaption>건축 촬영</figcaption></figure>
+          <figure><img src="portfolio/space-33.jpg" alt="공간 촬영" loading="lazy" width="900" height="600"><figcaption>공간 촬영</figcaption></figure>
+          <figure><img src="portfolio/space-35.jpg" alt="공간 촬영" loading="lazy" width="900" height="600"><figcaption>공간 촬영</figcaption></figure>
+        </div>
+        <details class="pf-more">
+          <summary>공간·건축 더 보기</summary>
+        <div class="pf-photos pf-flip">
+          <figure><img src="portfolio/building-37.jpg" alt="건축 촬영" loading="lazy" width="1500" height="1000"><figcaption>건축 촬영</figcaption></figure>
+          <figure><img src="portfolio/building-32.jpg" alt="건축 촬영" loading="lazy" width="900" height="600"><figcaption>건축 촬영</figcaption></figure>
+          <figure><img src="portfolio/aerial-building.jpg" alt="건축 촬영" loading="lazy" width="900" height="506"><figcaption>건축 촬영</figcaption></figure>
+        </div>
+        </details>
       </div>
       <div class="pf-block">
         <h3 class="pf-h">음식·제품</h3>
+        <div class="pf-photos pf-flip">
+          <figure><img src="portfolio/food-styling.jpg" alt="음식 촬영" loading="lazy" width="1500" height="1000"><figcaption>음식 촬영</figcaption></figure>
+          <figure><img src="portfolio/product-giftset.jpg" alt="제품 촬영" loading="lazy" width="900" height="600"><figcaption>제품 촬영</figcaption></figure>
+          <figure><img src="portfolio/food-table.jpg" alt="음식 촬영" loading="lazy" width="900" height="600"><figcaption>음식 촬영</figcaption></figure>
+        </div>
+        <details class="pf-more">
+          <summary>음식·제품 더 보기</summary>
         <div class="pf-photos">
-          <figure><img src="portfolio/food-styling.jpg" alt="음식 연출" loading="lazy"><figcaption>음식 연출</figcaption></figure>
-          <figure><img src="portfolio/product-giftset.jpg" alt="선물세트 구성" loading="lazy"><figcaption>선물세트 구성</figcaption></figure>
-          <figure><img src="portfolio/food-table.jpg" alt="상차림" loading="lazy"><figcaption>상차림</figcaption></figure>
+          <figure><img src="portfolio/food-38.jpg" alt="음식 촬영" loading="lazy" width="1500" height="1000"><figcaption>음식 촬영</figcaption></figure>
+          <figure><img src="portfolio/food-44.jpg" alt="음식 촬영" loading="lazy" width="900" height="600"><figcaption>음식 촬영</figcaption></figure>
+          <figure><img src="portfolio/food-42.jpg" alt="음식 촬영" loading="lazy" width="900" height="600"><figcaption>음식 촬영</figcaption></figure>
+        </div>
+        <div class="pf-photos pf-flip">
+          <figure><img src="portfolio/food-43.jpg" alt="음식 촬영" loading="lazy" width="1500" height="1000"><figcaption>음식 촬영</figcaption></figure>
+          <figure><img src="portfolio/product-39.jpg" alt="제품 촬영" loading="lazy" width="900" height="600"><figcaption>제품 촬영</figcaption></figure>
+          <figure><img src="portfolio/product-40.jpg" alt="제품 촬영" loading="lazy" width="900" height="600"><figcaption>제품 촬영</figcaption></figure>
+        </div>
+        </details>
+      </div>
+      <div class="pf-block">
+        <h3 class="pf-h">항공</h3>
+        <div class="pf-photos">
+          <figure><img src="portfolio/aerial-05.jpg" alt="항공 촬영" loading="lazy" width="1500" height="1125"><figcaption>항공 촬영</figcaption></figure>
+          <figure><img src="portfolio/aerial-11.jpg" alt="항공 촬영" loading="lazy" width="900" height="675"><figcaption>항공 촬영</figcaption></figure>
+          <figure><img src="portfolio/aerial-48.jpg" alt="항공 촬영" loading="lazy" width="900" height="600"><figcaption>항공 촬영</figcaption></figure>
+        </div>
+        <details class="pf-more">
+          <summary>항공 더 보기</summary>
+        <div class="pf-photos pf-flip">
+          <figure><img src="portfolio/aerial-46.jpg" alt="항공 촬영" loading="lazy" width="1500" height="1125"><figcaption>항공 촬영</figcaption></figure>
+          <figure><img src="portfolio/aerial-36.jpg" alt="항공 촬영" loading="lazy" width="900" height="675"><figcaption>항공 촬영</figcaption></figure>
+          <figure><img src="portfolio/aerial-50.jpg" alt="항공 촬영" loading="lazy" width="900" height="675"><figcaption>항공 촬영</figcaption></figure>
+        </div>
+        </details>
+      </div>
+      <div class="pf-block">
+        <h3 class="pf-h">인물</h3>
+        <div class="pf-photos pf-flip">
+          <figure><img src="portfolio/people-03.jpg" alt="인물 촬영" loading="lazy" width="1500" height="1000"><figcaption>인물 촬영</figcaption></figure>
+          <figure><img src="portfolio/craft-21.jpg" alt="공예 촬영" loading="lazy" width="900" height="600"><figcaption>공예 촬영</figcaption></figure>
+          <figure><img src="portfolio/people-52.jpg" alt="인물 촬영" loading="lazy" width="900" height="600"><figcaption>인물 촬영</figcaption></figure>
         </div>
       </div>
     </div>
