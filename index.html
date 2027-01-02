@@ -15,7 +15,7 @@
 <meta property="og:site_name" content="다원콘텐츠랩">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://nampro13.github.io/dawon-site/">
-<meta name="theme-color" content="#16181B">
+<meta name="theme-color" content="#111E34">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%2316181B'/%3E%3Cpath d='M14 24V14h10M40 14h10v10M50 40v10H40M24 50H14V40' fill='none' stroke='%23F2F3F1' stroke-width='4'/%3E%3Ccircle cx='32' cy='32' r='6' fill='%23D23A24'/%3E%3C/svg%3E">
 <meta property="og:locale" content="ko_KR">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -46,14 +46,14 @@
 <style>
 :root {
   /* 뷰파인더 한 장: 종이처럼 밝은 바탕, 먹색 글자, 녹화(REC) 빨강은 딱 한 군데만 */
-  --paper: #F2F3F1;
-  --paper-2: #E7E9E6;
-  --ink: #16181B;
-  --ink-soft: #4A4F55;
+  --paper: #F8F7F3;
+  --paper-2: #ECEBE5;
+  --ink: #111E34;
+  --ink-soft: #465064;
   --line: #C9CDCA;
   --rec: #D23A24;
   --af: #3B7A57;      /* 초점 확인(AF) 초록: 마우스를 올린 대상, 진행 단계 표시 */
-  --night: #121417;   /* 진행 방식 섹션의 어두운 바탕 */
+  --night: #111E34;   /* 진행 방식 섹션의 어두운 바탕 */
   --display: "Hahmlet", "Nanum Myeongjo", "AppleMyungjo", serif;
   --body: "IBM Plex Sans KR", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
   --mono: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
@@ -126,7 +126,7 @@ section[id], main[id] { scroll-margin-top: 76px; }
 .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 34px; }
 .btn { display: inline-flex; align-items: center; gap: 10px; padding: 14px 22px; border-radius: 2px; text-decoration: none; font-weight: 600; font-size: 16px; border: 1px solid var(--ink); }
 .btn-primary { background: var(--ink); color: var(--paper); }
-.btn-primary:hover { background: #000; }
+.btn-primary:hover { background: #0A1424; }
 .btn-ghost:hover { background: var(--paper-2); border-color: var(--af); }
 .btn-primary:hover { transform: translateY(-1px); }
 .ig-link { display: inline-flex; align-items: center; gap: 8px; align-self: center; margin-left: 6px; font-size: 15px; color: var(--ink-soft); text-decoration: none; border-bottom: 1px solid transparent; padding: 2px 0; }
@@ -184,7 +184,7 @@ section.block { padding: clamp(64px, 9vw, 112px) 0 0; }
 .band-dark .steps li:first-child { border-top-color: var(--af); }
 .band-dark .steps li::before { color: #7FB596; }
 .band-dark .steps span { color: #A9AEB4; }
-.band-dark .note { background: #1C1F23; border-left-color: var(--af); color: #D6D9DC; }
+.band-dark .note { background: #1B2B47; border-left-color: var(--af); color: #D6D9DC; }
 .steps li { transition: border-color .2s ease; }
 .band-dark .steps li:hover { border-top-color: var(--af); }
 .steps { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(6, 1fr); gap: 0; counter-reset: step; }
@@ -218,7 +218,7 @@ section.block { padding: clamp(64px, 9vw, 112px) 0 0; }
 .tel { display: inline-block; margin-top: 30px; font-family: var(--mono); font-size: clamp(28px, 4vw, 40px); text-decoration: none; letter-spacing: .01em; border-bottom: 2px solid var(--rec); padding-bottom: 4px; }
 .channels { margin-top: 26px; display: flex; flex-wrap: wrap; gap: 12px; }
 .channels a { color: var(--paper); border: 1px solid #5A5F65; padding: 10px 16px; border-radius: 2px; text-decoration: none; font-size: 15px; }
-.channels a:hover { border-color: var(--af); background: #1E2226; }
+.channels a:hover { border-color: var(--af); background: #1B2B47; }
 .checklist h3 { font-family: var(--body); font-size: 15px; font-weight: 600; color: #B9BDC1; margin-bottom: 14px; }
 .checklist ol { margin: 0; padding: 0; list-style: none; display: grid; gap: 0; border-top: 1px solid #3A3E43; }
 .checklist li { display: grid; grid-template-columns: 34px 1fr; padding: 13px 0; border-bottom: 1px solid #3A3E43; font-size: 16px; }
@@ -389,7 +389,7 @@ footer p { line-height: 1.8; }
 .pf-flip { grid-template-columns: 1fr 2fr; }
 .pf-flip figure:first-child { grid-column: 2; }
 .pf-photos figcaption { position: absolute; left: 0; bottom: 0; padding: 5px 11px; font-size: 14px; background: var(--paper); color: var(--ink); }
-.pf-scenes { margin-top: 28px; }
+.pf-scenes { margin-top: 28px; grid-template-columns: repeat(4, minmax(0, 1fr)); }
 .pf-more .pf-photos { margin-top: 10px; }
 .pf-more summary { display: inline-flex; align-items: center; gap: 8px; margin-top: 12px; padding: 8px 0; font-family: var(--mono); font-size: 14px; color: var(--ink-soft); cursor: pointer; list-style: none; }
 .pf-more summary::-webkit-details-marker { display: none; }
@@ -447,6 +447,55 @@ footer p { line-height: 1.8; }
   .hero2 h1 { font-size: 42px; }
   .hero2-photo { margin-top: 20px; }
 }
+
+/* 첫 화면: 사진 한 장을 화면 가득, 어두운 윗부분에 제목 */
+.hero3 { position: relative; overflow: hidden; background: #04060B; color: #F8F7F3; height: clamp(590px, calc(100svh - 290px), 800px); }
+.hero3-photo { position: absolute; left: 0; bottom: 0; width: 100%; height: auto; min-height: 350px; object-fit: cover; -webkit-mask-image: linear-gradient(transparent, #000 16%); mask-image: linear-gradient(transparent, #000 16%); }
+.hero3-in { position: relative; max-width: var(--wrap); margin: 0 auto; padding: clamp(28px, 3.4vw, 56px) var(--gutter) 0; display: grid; grid-template-columns: 1fr 350px; gap: 40px; align-items: start; }
+.hero3-kind { font-weight: 600; font-size: 17px; margin-bottom: 16px; color: #A9C6F2; }
+.hero3 h1 { font-size: clamp(34px, 3.4vw, 48px); line-height: 1.24; letter-spacing: -.025em; }
+.hero3 h1 span { display: block; white-space: nowrap; }
+.hero3 .hero3-side { display: block; margin: 0; padding-top: 40px; }
+.hero3 .lead { font-size: 19px; line-height: 1.6; }
+.hero3-btns { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 22px; }
+.hero3 .btn { justify-content: center; padding: 12px 14px; border-color: #F8F7F3; color: #F8F7F3; background: rgba(4, 6, 11, .55); }
+.hero3 .btn:hover { background: #F8F7F3; color: #111E34; }
+.hero3 .hero3-main { grid-column: 1 / 3; background: #A9C6F2; border-color: #A9C6F2; color: #111E34; }
+.hero3 a:focus-visible { outline-color: #F8F7F3; }
+/* 분야 띠: 누르면 그 분야 포트폴리오로 */
+.fields { background: #04060B; }
+.fields ul { list-style: none; margin: 0; padding: 4px 0 0; display: flex; gap: 4px; }
+.fields li { flex: 1 1 0; min-width: 0; transition: flex-grow .35s ease; }
+.fields li:hover, .fields li:focus-within { flex-grow: 1.7; }
+.fields a { position: relative; display: block; height: clamp(300px, 27vw, 420px); overflow: hidden; color: #F8F7F3; text-decoration: none; }
+.fields img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.fields a::after { content: ""; position: absolute; inset: 55% 0 0; background: linear-gradient(transparent, rgba(4, 6, 11, .82)); }
+.fields span { position: absolute; z-index: 1; left: 14px; bottom: 12px; font-family: var(--display); font-weight: 700; font-size: 19px; white-space: nowrap; }
+.fields a:focus-visible { outline: 3px solid #A9C6F2; outline-offset: -3px; }
+.pf-cta { margin-top: clamp(40px, 5vw, 60px); text-align: center; }
+.pf-h[id] { scroll-margin-top: 76px; }
+@media (max-width: 900px) {
+  .hero3 { height: auto; display: flex; flex-direction: column; }
+  .hero3-in { display: contents; }
+  .hero3-in > div { position: relative; z-index: 1; padding: 30px var(--gutter) 0; }
+  .hero3-photo { position: static; order: 1; height: 42vw; min-height: 300px; margin-top: -14px; }
+  .hero3 .hero3-side { order: 2; padding: 22px var(--gutter) 26px; }
+  .fields ul { flex-wrap: wrap; }
+  .fields li, .fields li:hover, .fields li:focus-within { flex: 0 0 calc(25% - 3px); }
+  .fields a { height: 220px; }
+}
+@media (max-width: 560px) {
+  .hero3-kind { font-size: 15px; margin-bottom: 10px; }
+  .hero3 h1 { font-size: clamp(20px, 7vw, 36px); }
+  .hero3 h1 span { white-space: normal; }
+  .hero3 .lead { font-size: 16px; }
+  .hero3-btns { margin-top: 16px; }
+  .fields li, .fields li:hover, .fields li:focus-within { flex: 0 0 calc(50% - 2px); }
+  .fields a { height: 112px; }
+  .facts li { padding-top: 13px; padding-bottom: 13px; }
+  .pf-cta .btn { display: flex; justify-content: center; }
+  .fields span { font-size: 17px; left: 12px; bottom: 9px; }
+}
 </style>
 </head>
 <body>
@@ -456,10 +505,10 @@ footer p { line-height: 1.8; }
   <div class="wrap">
     <a class="logo" href="#top">다원콘텐츠랩 <small>DAWON CONTENTS LAB</small></a>
     <nav aria-label="주요 메뉴">
-      <a href="#about">소개</a>
       <a href="#services">제작 분야</a>
-      <a href="#process">진행 방식</a>
       <a href="#portfolio">포트폴리오</a>
+      <a href="#process">진행 방식</a>
+      <a href="#about">소개</a>
       <a href="#works">실적</a>
       <a href="#contact">문의</a>
     </nav>
@@ -468,26 +517,35 @@ footer p { line-height: 1.8; }
 </header>
 
 <main id="top">
-  <section class="hero2" aria-label="첫 화면">
-    <div class="wrap hero2-text">
+  <section class="hero3" aria-label="첫 화면">
+    <img class="hero3-photo" src="portfolio/hero-stage-full.jpg" width="2600" height="676" fetchpriority="high" alt="푸른 조명이 비친 무대에서 오케스트라와 성악가들이 함께 공연하는 장면">
+    <div class="hero3-in">
       <div>
-        <p class="hero2-kind">전주·전북 사진 촬영 · 영상 제작</p>
+        <p class="hero3-kind">전주·전북 사진 촬영 · 영상 제작</p>
         <h1><span>같은 현장이라도</span> <span>어디에 시선을 두느냐에 따라</span> <span>남는 장면이 달라집니다.</span></h1>
       </div>
-      <div class="hero2-side">
+      <div class="hero3-side hero2-actions">
         <p class="lead">기업과 기관의 행사부터 브랜드 홍보까지, <span class="nb">기획·촬영·편집·납품을</span> 한 팀이 맡습니다.</p>
-        <div class="hero2-actions">
-          <a class="btn btn-primary" href="#portfolio">대표 작업 보기</a>
-          <a class="btn btn-ghost" href="tel:0637154783">전화 문의</a>
-          <a class="btn btn-ghost" href="https://pf.kakao.com/_nEMxan" target="_blank" rel="noopener">카카오톡 상담</a>
+        <div class="hero3-btns">
+          <a class="btn hero3-main" href="#portfolio">대표 작업 보기</a>
+          <a class="btn" href="tel:0637154783">전화 문의</a>
+          <a class="btn" href="https://pf.kakao.com/_nEMxan" target="_blank" rel="noopener">카카오톡 상담</a>
         </div>
       </div>
     </div>
-    <figure class="hero2-photo">
-      <img src="portfolio/hero-stage.jpg" width="2400" height="750" fetchpriority="high" alt="푸른 조명이 비친 무대에서 오케스트라와 성악가들이 함께 공연하는 장면">
-    </figure>
   </section>
-
+  <nav class="fields" aria-label="분야별 작업">
+    <ul>
+      <li><a href="#pf-event"><img src="portfolio/event-06.jpg" alt="" style="object-position:38% 50%"><span>행사</span></a></li>
+      <li><a href="#pf-festival"><img src="portfolio/festival-15.jpg" alt="" style="object-position:10% 50%"><span>축제</span></a></li>
+      <li><a href="#pf-stage"><img src="portfolio/stage-14.jpg" alt="" style="object-position:46% 50%"><span>공연</span></a></li>
+      <li><a href="#pf-exhibition"><img src="portfolio/exhibition-31.jpg" alt="" style="object-position:42% 50%"><span>전시</span></a></li>
+      <li><a href="#pf-space"><img src="portfolio/space-33-large.jpg" alt="" style="object-position:74% 50%"><span>공간·건축</span></a></li>
+      <li><a href="#pf-food"><img src="portfolio/food-styling.jpg" alt="" style="object-position:62% 50%"><span>음식·제품</span></a></li>
+      <li><a href="#pf-aerial"><img src="portfolio/aerial-05.jpg" alt="" style="object-position:46% 50%"><span>항공</span></a></li>
+      <li><a href="#pf-people"><img src="portfolio/people-03.jpg" alt="" style="object-position:54% 50%"><span>인물</span></a></li>
+    </ul>
+  </nav>
   <div class="facts">
     <div class="wrap">
       <ul>
@@ -499,27 +557,10 @@ footer p { line-height: 1.8; }
     </div>
   </div>
 
-  <section class="block" id="about">
-    <div class="wrap about">
-      <p class="scene"><b>S#1</b>소개</p>
-      <div class="about-body">
-        <p class="quote">같은 장면도 어떤 시선으로 보느냐에 따라 전혀 다르게 남습니다. 다원콘텐츠랩은 그 차이를 만드는 일을 합니다.</p>
-        <p>전주와 전북의 사람, 거리, 행사를 오래 기록하며 이 지역을 누구보다 아끼게 되었습니다. 익숙한 풍경에서도 그곳만의 결을 찾아내고, 브랜드가 가진 이야기를 가장 좋은 얼굴로 보여주는 일. 저희는 그 일에 자부심을 갖고 있습니다.</p>
-        <p>결과물만큼 과정도 깔끔해야 한다고 믿습니다. 기획부터 납품까지 한 팀에서 책임지기 때문에 여러 업체를 오가며 조율할 필요가 없고, 약속한 일정과 품질은 끝까지 지켜집니다. 한 번 함께 일한 분들이 다시 찾는 파트너가 되는 것, 그것이 다원콘텐츠랩이 일하는 기준입니다.</p>
-        <dl class="profile">
-          <dt>대표</dt><dd>남경선 · 사진작가, 영상 제작자, 촬영 교육 강사</dd>
-          <dt>이력</dt><dd>‘간직하고픈 지금’ 창업 → 와이에스콘텐츠 → 다원콘텐츠랩</dd>
-          <dt>소재지</dt><dd>전북창조경제혁신센터 518호</dd>
-          <dt>수상</dt><dd>전주정보문화산업진흥원 표창</dd>
-        </dl>
-      </div>
-    </div>
-  </section>
-
   <section class="block" id="services">
     <div class="wrap">
       <div class="sec-head">
-        <p class="scene"><b>S#2</b>제작 분야</p>
+        <p class="scene"><b>S#1</b>제작 분야</p>
         <h2>브랜드에 필요한 콘텐츠를 만듭니다</h2>
       </div>
       <ul class="services">
@@ -590,47 +631,28 @@ footer p { line-height: 1.8; }
     </div>
   </section>
 
-  <section class="block band-dark" id="process">
-    <div class="wrap">
-      <div class="sec-head">
-        <p class="scene"><b>S#3</b>진행 방식</p>
-        <h2>체계적인 업무 시스템으로 움직입니다</h2>
-      </div>
-      <ol class="steps">
-        <li><b>상담·목표 정리</b><span>목적, 용도, 꼭 담을 장면을 정리합니다</span></li>
-        <li><b>기획안·견적</b><span>촬영 계획과 견적서를 드립니다</span></li>
-        <li><b>현장 촬영</b><span>계획에 맞춰 현장을 진행합니다</span></li>
-        <li><b>편집·보정</b><span>기획 의도에 맞춰 편집합니다</span></li>
-        <li><b>검토·수정</b><span>담당자 의견을 반영해 다듬습니다</span></li>
-        <li><b>납품·정산</b><span>최종본 전달, 세금계산서 발행</span></li>
-      </ol>
-      <p class="note">단계마다 진행 상황을 공유하고, 견적은 부가세 별도(공급가) 기준으로 안내합니다. 계약과 예산 집행에 필요한 견적서, 사업자등록증 사본, 세금계산서를 바로 준비해 드립니다.</p>
-    </div>
-  </section>
-
   <section class="block pf" id="portfolio">
     <div class="wrap">
       <div class="sec-head">
-        <p class="scene"><b>S#4</b>포트폴리오</p>
+        <p class="scene"><b>S#2</b>포트폴리오</p>
         <h2>현장에서 담은 장면들</h2>
       </div>
       <div class="pf-block">
-        <h3 class="pf-h">영상</h3>
+        <h3 class="pf-h" id="pf-video">영상</h3>
         <ul class="pf-videos">
-          <li><a href="https://youtu.be/f3OzbXufpJ0" target="_blank" rel="noopener"><span class="pf-thumb"><img src="portfolio/video-wellness-festa.jpg" alt="" loading="lazy" width="1280" height="720"><span class="pf-play">3:16</span></span><span class="pf-title">내장산 웰니스페스타</span><span class="pf-sub">축제 현장 영상</span></a></li>
           <li><a href="https://youtu.be/HRMEzazJ22E" target="_blank" rel="noopener"><span class="pf-thumb"><img src="portfolio/video-taean-symposium.jpg" alt="" loading="lazy" width="1280" height="720"><span class="pf-play">3:27</span></span><span class="pf-title">태안 원예 심포지움</span><span class="pf-sub">행사 스케치 영상</span></a></li>
+          <li><a href="https://youtu.be/f3OzbXufpJ0" target="_blank" rel="noopener"><span class="pf-thumb"><img src="portfolio/video-wellness-start.jpg" alt="" loading="lazy" width="1280" height="720"><span class="pf-play">3:16</span></span><span class="pf-title">내장산 웰니스페스타</span><span class="pf-sub">축제 현장 영상</span></a></li>
           <li><a href="https://youtu.be/KDRVRoTqKYg" target="_blank" rel="noopener"><span class="pf-thumb"><img src="portfolio/video-event-sketch.jpg" alt="" loading="lazy" width="1280" height="720"><span class="pf-play">0:31</span></span><span class="pf-title">현장의 흐름을 담는 행사 스케치</span><span class="pf-sub">짧은 스케치 영상</span></a></li>
         </ul>
         <ul class="pf-videos pf-scenes">
           <li><span class="pf-thumb"><img src="portfolio/video-scenes-stage.jpg" alt="공연 영상 주요 장면" loading="lazy" width="1280" height="720"></span><span class="pf-title">공연 영상</span><span class="pf-sub">주요 장면</span></li>
           <li><span class="pf-thumb"><img src="portfolio/video-scenes-festival.jpg" alt="축제 영상 주요 장면" loading="lazy" width="1280" height="720"></span><span class="pf-title">축제 영상</span><span class="pf-sub">주요 장면</span></li>
           <li><span class="pf-thumb"><img src="portfolio/video-scenes-event.jpg" alt="행사 영상 주요 장면" loading="lazy" width="1280" height="720"></span><span class="pf-title">행사 영상</span><span class="pf-sub">주요 장면</span></li>
-          <li><span class="pf-thumb"><img src="portfolio/video-scenes-promo.jpg" alt="홍보 영상 주요 장면" loading="lazy" width="1280" height="720"></span><span class="pf-title">홍보 영상</span><span class="pf-sub">주요 장면</span></li>
           <li><span class="pf-thumb"><img src="portfolio/video-scenes-product.jpg" alt="제품 영상 주요 장면" loading="lazy" width="1280" height="720"></span><span class="pf-title">제품 영상</span><span class="pf-sub">주요 장면</span></li>
         </ul>
       </div>
       <div class="pf-block">
-        <h3 class="pf-h">행사</h3>
+        <h3 class="pf-h" id="pf-event">행사</h3>
         <div class="pf-photos">
           <figure><img src="portfolio/event-06.jpg" alt="행사 촬영" loading="lazy" width="1500" height="1000"><figcaption>행사 촬영</figcaption></figure>
           <figure><img src="portfolio/event-08.jpg" alt="행사 촬영" loading="lazy" width="900" height="600"><figcaption>행사 촬영</figcaption></figure>
@@ -646,7 +668,7 @@ footer p { line-height: 1.8; }
         </details>
       </div>
       <div class="pf-block">
-        <h3 class="pf-h">축제</h3>
+        <h3 class="pf-h" id="pf-festival">축제</h3>
         <div class="pf-photos pf-flip">
           <figure><img src="portfolio/festival-15.jpg" alt="축제 촬영" loading="lazy" width="1500" height="1000"><figcaption>축제 촬영</figcaption></figure>
           <figure><img src="portfolio/festival-19.jpg" alt="축제 촬영" loading="lazy" width="900" height="600"><figcaption>축제 촬영</figcaption></figure>
@@ -662,11 +684,11 @@ footer p { line-height: 1.8; }
         </details>
       </div>
       <div class="pf-block">
-        <h3 class="pf-h">공연</h3>
+        <h3 class="pf-h" id="pf-stage">공연</h3>
         <div class="pf-photos">
           <figure><img src="portfolio/stage-12.jpg" alt="공연 촬영" loading="lazy" width="1500" height="1000"><figcaption>공연 촬영</figcaption></figure>
           <figure><img src="portfolio/stage-14.jpg" alt="공연 촬영" loading="lazy" width="900" height="600"><figcaption>공연 촬영</figcaption></figure>
-          <figure><img src="portfolio/stage-20.jpg" alt="공연 촬영" loading="lazy" width="900" height="600"><figcaption>공연 촬영</figcaption></figure>
+          <figure><img src="portfolio/stage-20.jpg" alt="사진 그룹전 준비" loading="lazy" width="900" height="600"><figcaption>사진 그룹전 준비</figcaption></figure>
         </div>
         <details class="pf-more">
           <summary>공연 더 보기</summary>
@@ -678,39 +700,23 @@ footer p { line-height: 1.8; }
         </details>
       </div>
       <div class="pf-block">
-        <h3 class="pf-h">전시</h3>
+        <h3 class="pf-h" id="pf-exhibition">전시</h3>
         <div class="pf-photos pf-flip">
-          <figure><img src="portfolio/exhibition-screen.jpg" alt="전시 촬영" loading="lazy" width="1500" height="999"><figcaption>전시 촬영</figcaption></figure>
-          <figure><img src="portfolio/exhibition-room.jpg" alt="전시 촬영" loading="lazy" width="900" height="599"><figcaption>전시 촬영</figcaption></figure>
-          <figure><img src="portfolio/exhibition-26.jpg" alt="전시 촬영" loading="lazy" width="900" height="599"><figcaption>전시 촬영</figcaption></figure>
-        </div>
-        <details class="pf-more">
-          <summary>전시 더 보기</summary>
-        <div class="pf-photos">
           <figure><img src="portfolio/exhibition-28.jpg" alt="전시 촬영" loading="lazy" width="1500" height="1000"><figcaption>전시 촬영</figcaption></figure>
           <figure><img src="portfolio/exhibition-29.jpg" alt="전시 촬영" loading="lazy" width="900" height="600"><figcaption>전시 촬영</figcaption></figure>
           <figure><img src="portfolio/exhibition-31.jpg" alt="전시 촬영" loading="lazy" width="900" height="600"><figcaption>전시 촬영</figcaption></figure>
         </div>
-        </details>
       </div>
       <div class="pf-block">
-        <h3 class="pf-h">공간·건축</h3>
+        <h3 class="pf-h" id="pf-space">공간·건축</h3>
         <div class="pf-photos">
-          <figure><img src="portfolio/building-30.jpg" alt="건축 촬영" loading="lazy" width="1500" height="844"><figcaption>건축 촬영</figcaption></figure>
-          <figure><img src="portfolio/space-33.jpg" alt="공간 촬영" loading="lazy" width="900" height="600"><figcaption>공간 촬영</figcaption></figure>
-          <figure><img src="portfolio/space-35.jpg" alt="공간 촬영" loading="lazy" width="900" height="600"><figcaption>공간 촬영</figcaption></figure>
-        </div>
-        <details class="pf-more">
-          <summary>공간·건축 더 보기</summary>
-        <div class="pf-photos pf-flip">
-          <figure><img src="portfolio/building-37.jpg" alt="건축 촬영" loading="lazy" width="1500" height="1000"><figcaption>건축 촬영</figcaption></figure>
+          <figure><img src="portfolio/space-33-large.jpg" alt="공간 촬영" loading="lazy" width="1500" height="1000"><figcaption>공간 촬영</figcaption></figure>
           <figure><img src="portfolio/building-32.jpg" alt="건축 촬영" loading="lazy" width="900" height="600"><figcaption>건축 촬영</figcaption></figure>
           <figure><img src="portfolio/aerial-building.jpg" alt="건축 촬영" loading="lazy" width="900" height="506"><figcaption>건축 촬영</figcaption></figure>
         </div>
-        </details>
       </div>
       <div class="pf-block">
-        <h3 class="pf-h">음식·제품</h3>
+        <h3 class="pf-h" id="pf-food">음식·제품</h3>
         <div class="pf-photos pf-flip">
           <figure><img src="portfolio/food-styling.jpg" alt="음식 촬영" loading="lazy" width="1500" height="1000"><figcaption>음식 촬영</figcaption></figure>
           <figure><img src="portfolio/product-giftset.jpg" alt="제품 촬영" loading="lazy" width="900" height="600"><figcaption>제품 촬영</figcaption></figure>
@@ -731,7 +737,7 @@ footer p { line-height: 1.8; }
         </details>
       </div>
       <div class="pf-block">
-        <h3 class="pf-h">항공</h3>
+        <h3 class="pf-h" id="pf-aerial">항공</h3>
         <div class="pf-photos">
           <figure><img src="portfolio/aerial-05.jpg" alt="항공 촬영" loading="lazy" width="1500" height="1125"><figcaption>항공 촬영</figcaption></figure>
           <figure><img src="portfolio/aerial-11.jpg" alt="항공 촬영" loading="lazy" width="900" height="675"><figcaption>항공 촬영</figcaption></figure>
@@ -747,12 +753,48 @@ footer p { line-height: 1.8; }
         </details>
       </div>
       <div class="pf-block">
-        <h3 class="pf-h">인물</h3>
+        <h3 class="pf-h" id="pf-people">인물</h3>
         <div class="pf-photos pf-flip">
           <figure><img src="portfolio/people-03.jpg" alt="인물 촬영" loading="lazy" width="1500" height="1000"><figcaption>인물 촬영</figcaption></figure>
           <figure><img src="portfolio/craft-21.jpg" alt="공예 촬영" loading="lazy" width="900" height="600"><figcaption>공예 촬영</figcaption></figure>
           <figure><img src="portfolio/people-52.jpg" alt="인물 촬영" loading="lazy" width="900" height="600"><figcaption>인물 촬영</figcaption></figure>
         </div>
+      </div>
+      <p class="pf-cta"><a class="btn btn-primary" href="#contact">촬영 구성 문의하기</a></p>
+    </div>
+  </section>
+
+  <section class="block band-dark" id="process">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="scene"><b>S#3</b>진행 방식</p>
+        <h2>체계적인 업무 시스템으로 움직입니다</h2>
+      </div>
+      <ol class="steps">
+        <li><b>상담·목표 정리</b><span>목적, 용도, 꼭 담을 장면을 정리합니다</span></li>
+        <li><b>기획안·견적</b><span>촬영 계획과 견적서를 드립니다</span></li>
+        <li><b>현장 촬영</b><span>계획에 맞춰 현장을 진행합니다</span></li>
+        <li><b>편집·보정</b><span>기획 의도에 맞춰 편집합니다</span></li>
+        <li><b>검토·수정</b><span>담당자 의견을 반영해 다듬습니다</span></li>
+        <li><b>납품·정산</b><span>최종본 전달, 세금계산서 발행</span></li>
+      </ol>
+      <p class="note">단계마다 진행 상황을 공유하고, 견적은 부가세 별도(공급가) 기준으로 안내합니다. 계약과 예산 집행에 필요한 견적서, 사업자등록증 사본, 세금계산서를 바로 준비해 드립니다.</p>
+    </div>
+  </section>
+
+  <section class="block" id="about">
+    <div class="wrap about">
+      <p class="scene"><b>S#4</b>소개</p>
+      <div class="about-body">
+        <p class="quote">같은 장면도 어떤 시선으로 보느냐에 따라 전혀 다르게 남습니다. 다원콘텐츠랩은 그 차이를 만드는 일을 합니다.</p>
+        <p>전주와 전북의 사람, 거리, 행사를 오래 기록하며 이 지역을 누구보다 아끼게 되었습니다. 익숙한 풍경에서도 그곳만의 결을 찾아내고, 브랜드가 가진 이야기를 가장 좋은 얼굴로 보여주는 일. 저희는 그 일에 자부심을 갖고 있습니다.</p>
+        <p>결과물만큼 과정도 깔끔해야 한다고 믿습니다. 기획부터 납품까지 한 팀에서 책임지기 때문에 여러 업체를 오가며 조율할 필요가 없고, 약속한 일정과 품질은 끝까지 지켜집니다. 한 번 함께 일한 분들이 다시 찾는 파트너가 되는 것, 그것이 다원콘텐츠랩이 일하는 기준입니다.</p>
+        <dl class="profile">
+          <dt>대표</dt><dd>남경선 · 사진작가, 영상 제작자, 촬영 교육 강사</dd>
+          <dt>이력</dt><dd>‘간직하고픈 지금’ 창업 → 와이에스콘텐츠 → 다원콘텐츠랩</dd>
+          <dt>소재지</dt><dd>전북창조경제혁신센터 518호</dd>
+          <dt>수상</dt><dd>전주정보문화산업진흥원 표창</dd>
+        </dl>
       </div>
     </div>
   </section>
@@ -779,6 +821,13 @@ footer p { line-height: 1.8; }
       </div>
     </div>
   </section>
+
+
+
+
+
+
+
 
   <section class="contact" id="contact">
     <div class="wrap">
